@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T03:25:04.423530+00:00",
+  "generated_at": "2026-12-03T06:23:41.988630+00:00",
   "timezone": "Europe/Moscow",
   "from": "2026-12-03",
   "to": "2027-01-14",
   "status": "partial",
   "checked_source_count": 149,
   "unavailable_source_count": 1,
-  "event_count": 119,
+  "event_count": 120,
   "refresh_interval_hours": 3,
   "notes": [
     "Только анонсы, прочитанные на открытых страницах Telegram без авторизации.",
@@ -1714,6 +1714,30 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06"
+      ],
+      "registration_url": "",
+      "city_status": "must_verify",
+      "event_status": "must_verify",
+      "registration_status": "not_checked"
+    },
+    {
+      "id": "f5b75f9472bcd87c013c27cfb44d7b0ea227aaac6c268a8b1ebf64b9011fbae7",
+      "source_title": "Читай-город",
+      "published_at": "2026-12-03T06:01:58+00:00",
+      "dates_detected": [
+        "2026-12-04"
+      ],
+      "time_detected": "19:00",
+      "venue_detected": "",
+      "event_types": [
+        "встреча с автором или издательством"
+      ],
+      "text": "Творческая встреча с детской писательницей Викторией Ледерман\nВиктория Ледерман — живой классик, одна из самых любимых читателями авторов книг для детей и подростков. Лауреат премии имени Владислава Крапивина, литературных премий «Книгуру» и «Алиса» имени Кира Булычёва. Книги Виктории всегда увлекательны и психологически достоверны, даже если герои путешествуют во времени.\n📍\n4 декабря, 19:00 | Москва, ТРЦ «Европейский», Читай-город\nРегистрация\nБольше подробностей — в\nЧитай-встрече.\nЧитай-город\n.\nЧитай-город в\nMAX\nи\nВКонтакте\n.",
+      "sources": [
+        "https://t.me/chitai_gorod_official/20130"
+      ],
+      "dates_in_window": [
+        "2026-12-04"
       ],
       "registration_url": "",
       "city_status": "must_verify",
