@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T06:23:33.237042+00:00",
+  "generated_at": "2026-12-11T09:25:04.512779+00:00",
   "timezone": "Europe/Moscow",
   "from": "2026-12-11",
   "to": "2027-01-22",
   "status": "partial",
   "checked_source_count": 148,
   "unavailable_source_count": 2,
-  "event_count": 69,
+  "event_count": 70,
   "refresh_interval_hours": 3,
   "notes": [
     "Только анонсы, прочитанные на открытых страницах Telegram без авторизации.",
@@ -1483,6 +1483,30 @@
         "2026-12-17"
       ],
       "registration_url": "https://podpisnie-izdaniya.timepad.ru/event/4354863/",
+      "city_status": "must_verify",
+      "event_status": "must_verify",
+      "registration_status": "not_checked"
+    },
+    {
+      "id": "0ba54025ea76586ac13f3bb0267a823bf86a25cf84c5bb088bc639ffc0a4bed0",
+      "source_title": "Издательство «Питер»",
+      "published_at": "2026-12-11T07:03:02+00:00",
+      "dates_detected": [
+        "2026-12-18"
+      ],
+      "time_detected": "19:00",
+      "venue_detected": "Адрес:",
+      "event_types": [
+        "презентация"
+      ],
+      "text": "Приглашаем на презентацию книги Петроса Теодору «Тень. Наш молчаливый спутник на жизненном пути»\n18 декабря\nвсемирно известный гештальт-терапевт представит свою новую книгу в магазине\n«Буквоед»\n. Гость из Греции расскажет российским читателям о своем авторском подходе процесс-сценических практик, а также объяснит, как на его работу повлияла концепция гештальт-терапии.\nПриходите, чтобы узнать, как познакомиться со своей Тенью! Готовьте вопросы автору!\nДата:\n18 декабря в 19:00.\nАдрес:\nСанкт-Петербург, Невский пр., 46, книжный магазин «Буквоед», 3 этаж.\nВход свободный.\n💙\nНаше сообщество ВКонтакте\n|\n💬\nНаш канал в MAX",
+      "sources": [
+        "https://t.me/piterforpeople/5749"
+      ],
+      "dates_in_window": [
+        "2026-12-18"
+      ],
+      "registration_url": "",
       "city_status": "must_verify",
       "event_status": "must_verify",
       "registration_status": "not_checked"
