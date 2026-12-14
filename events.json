@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T15:26:34.052267+00:00",
+  "generated_at": "2026-12-14T18:25:52.125846+00:00",
   "timezone": "Europe/Moscow",
   "from": "2026-12-14",
   "to": "2027-01-25",
   "status": "partial",
   "checked_source_count": 148,
   "unavailable_source_count": 2,
-  "event_count": 58,
+  "event_count": 59,
   "refresh_interval_hours": 3,
   "notes": [
     "Только анонсы, прочитанные на открытых страницах Telegram без авторизации.",
@@ -573,7 +573,8 @@
       ],
       "text": "❤️\nПланы на ближайшую неделю в домике, приглашаем вас присоединиться к нашему празднику:\n🎊\n16 декабря, среда\n⏺️\n18:00 Презентация выставки проекта «Норвежский литературный маршрут». Спектакль «Марципановый пир» по мотивам книги Руне Белсвика «Простодурсен. Зима…",
       "sources": [
-        "https://t.me/domiki_samokatbook/6090"
+        "https://t.me/domiki_samokatbook/6090",
+        "https://t.me/domiki_samokatbook/6092"
       ],
       "dates_in_window": [
         "2026-12-16"
@@ -1127,6 +1128,30 @@
       "dates_in_window": [
         "2026-12-19",
         "2026-12-20"
+      ],
+      "registration_url": "",
+      "city_status": "must_verify",
+      "event_status": "must_verify",
+      "registration_status": "not_checked"
+    },
+    {
+      "id": "1d2d17171f603f3f48cd5824ed89c0217622d25f447eab645626436af3b85c42",
+      "source_title": "носорог",
+      "published_at": "2026-12-14T15:38:10+00:00",
+      "dates_detected": [
+        "2026-12-19"
+      ],
+      "time_detected": "12:00–21:00",
+      "venue_detected": "",
+      "event_types": [
+        "книжная ярмарка или фестиваль"
+      ],
+      "text": "В эту субботу с «Носорогом» можно будет встретиться не только на\nКуче³\nи ‘\nРазвороте\n’, но и на книжной ярмарке\nbook nook №1\nв\nDes Esseintes Library\n.\nС собой, помимо книг и мерча, также возьмём немного искусства — шелкографии по мотивам наших изданий и\nмаскарадную\nновинку\n.\n👃\n19 декабря, 12:00–21:00\n👃\nЛенинградский пр-т, 17\n👃\nПодробности и регистрация",
+      "sources": [
+        "https://t.me/nosorogmagazine/3192"
+      ],
+      "dates_in_window": [
+        "2026-12-19"
       ],
       "registration_url": "",
       "city_status": "must_verify",
