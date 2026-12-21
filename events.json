@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T03:37:54.830624+00:00",
+  "generated_at": "2026-12-21T06:39:57.330550+00:00",
   "timezone": "Europe/Moscow",
   "from": "2026-12-21",
   "to": "2027-02-01",
   "status": "partial",
   "checked_source_count": 146,
   "unavailable_source_count": 4,
-  "event_count": 27,
+  "event_count": 28,
   "refresh_interval_hours": 3,
   "notes": [
     "Только анонсы, прочитанные на открытых страницах Telegram без авторизации.",
@@ -491,6 +491,32 @@
         "2026-12-27"
       ],
       "registration_url": "https://archipelag-publishing.timepad.ru/event/4330091/",
+      "city_status": "must_verify",
+      "event_status": "must_verify",
+      "registration_status": "not_checked"
+    },
+    {
+      "id": "c5dfc4c31eb00865af960b2b1ca28af582881deb15936a55b50dbd8353dc4033",
+      "source_title": "Карта мира",
+      "published_at": "2026-12-21T05:28:01+00:00",
+      "dates_detected": [
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "time_detected": "с 14:00 до 20:00",
+      "venue_detected": "",
+      "event_types": [
+        "гаражная распродажа"
+      ],
+      "text": "РАСПИСАНИЕ ЗИМНИХ КАНИКУЛ в Карте мира!\nЧетыре лекции, ночной книжный, несколько клубных встреч, писательский воркшоп, мастер-класс по коллажам на пластинках, благотворительный спидфрендинг, маленькая гаражка и традиционный пельменный клуб в Меморис — сохраняйте афишу на длинные январские выходные, все билеты уже\nздесь\n.\n31 декабря мы будем открыты с 11:00 до 18:00, а 1 января будем ждать вас с 14:00 до 20:00. Все прочие дни в году открыты и ждём вас на Красноярской, 3 с одиннадцати до девяти\n🙋‍♀️",
+      "sources": [
+        "https://t.me/detiperemen/4113"
+      ],
+      "dates_in_window": [
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "registration_url": "",
       "city_status": "must_verify",
       "event_status": "must_verify",
       "registration_status": "not_checked"
