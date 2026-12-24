@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T09:42:18.108724+00:00",
+  "generated_at": "2026-12-24T12:39:54.846362+00:00",
   "timezone": "Europe/Moscow",
   "from": "2026-12-24",
   "to": "2027-02-04",
   "status": "partial",
-  "checked_source_count": 145,
-  "unavailable_source_count": 5,
+  "checked_source_count": 146,
+  "unavailable_source_count": 4,
   "event_count": 22,
   "refresh_interval_hours": 3,
   "notes": [
